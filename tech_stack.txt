@@ -1,0 +1,22 @@
+Frontend - React (TS)
+Styling - Tailwindcss + shadcn/ui
+State management - Zustand
+Server state - TanStack Query
+Graph visualization - React Flow
+Backend - Django + DRF
+Authentication - SimpleJWT
+Primary database - PostgreSQL
+Vector database - pgvector
+Graph database - Neo4j(V2, optional)
+Cache and task broker - Redis
+Background processing - Celery
+Real-time communication - Django Channels
+Code parsing - Tree-sitter + Python AST
+Git operations - GitPython
+LLM - Gemini/OpenAI/Ollama
+Embeddings - Code-capable embedding model
+AI orchestration - LangGraph(v3)
+API documentation - drf-spectacular
+Testing - Pytest + Vitest
+Infrastructure - Docker compose
+CI/CD - Github actions
